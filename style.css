@@ -1,0 +1,149 @@
+body{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+.main{
+    background-color: #1c1c1a;
+    height: 85vh;
+    width: 95vw;
+    position: relative;
+    margin-top: 30px;
+    border-radius: 7px;
+    overflow-y:scroll ;
+    
+}
+
+.nav{
+    height: 7vh;
+    width: 95vw;
+    background-color: #1a1a1c;
+    position: relative;
+    margin-top: 5px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ul{
+    display: flex;
+    gap: 8px;
+    position: relative;
+    margin-right: 7px;
+}
+
+.ul li{
+    list-style: none;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+::-webkit-scrollbar {
+    width: 8px;        
+}
+
+::-webkit-scrollbar-track {
+    background: #111;      
+}
+
+::-webkit-scrollbar-thumb {
+    background: #444;         
+    border-radius: 10px;    
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #666;        
+}
+
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #444 #111;
+}
+
+hr{
+
+    border-top: 4px solid #4a4ab9
+}
+
+@media (max-width: 900px) {
+
+    .nav, .main {
+        width: 98vw;
+    }
+
+    .ul {
+        gap: 15px; 
+    }
+
+    .main {
+        padding: 15px;
+        height: calc(100vh - 140px);
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+    h2 {
+        font-size: 1.3rem;
+    }
+    p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+
+    body {
+        justify-content: flex-start;
+    }
+
+    .nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+        align-items: center;
+    }
+
+    .title {
+        font-size: 1.2rem;
+        margin-bottom: 8px;
+    }
+
+    .ul {
+        gap: 10px;
+        font-size: 0.9rem;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .main {
+        width: 95vw;
+        height: calc(100vh - 200px);
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+    }
+    h2 {
+        font-size: 1.1rem;
+    }
+    p {
+        font-size: 0.9rem;
+        line-height: 1.4rem;
+    }
+
+    hr {
+        margin: 20px 0;
+    }
+}
